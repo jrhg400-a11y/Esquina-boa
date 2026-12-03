@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Esquina Boa Taquaral – Bar & Restaurante</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F5F3; --ink:#0F2F2B; --muted:#4A625E; --plate:#0F2F2B; --plate-ink:#F2F5F3;
+  --saffron:#F2B632; --coral:#D9482B; --card:#FFFFFF; --line:#C9D6D1;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0B1F1C;--ink:#EAF0ED;--muted:#9DB3AD;--plate:#F2B632;--plate-ink:#0F2F2B;--card:#12302B;--line:#24453F;}
+}
+:root[data-theme="dark"]{--bg:#0B1F1C;--ink:#EAF0ED;--muted:#9DB3AD;--plate:#F2B632;--plate-ink:#0F2F2B;--card:#12302B;--line:#24453F;}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header.hero{padding:48px 0 56px}
+.plate{display:inline-block;background:var(--plate);color:var(--plate-ink);border:4px double currentColor;outline:6px solid var(--plate);outline-offset:-14px;padding:22px 28px;border-radius:10px;max-width:100%}
+.plate small{display:block;font-weight:600;font-size:.85rem;opacity:.85}
+.plate h1{font-weight:800;font-size:clamp(2.4rem,9vw,4.6rem);letter-spacing:-.02em;margin:6px 0}
+.plate .addr{font-weight:600;font-size:1rem}
+.lead{max-width:34ch;font-size:1.25rem;margin:28px 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:14px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--saffron);color:#0F2F2B;border-color:var(--saffron)}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-weight:800;font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 24px;max-width:56ch}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.box h3{font-weight:800;font-size:1.3rem;margin-bottom:10px}
+.item{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.item:last-child{border-bottom:0}
+.item b{font-weight:600}.item span{color:var(--muted);font-size:.9rem;display:block}
+.price{white-space:nowrap;font-weight:600}
+.hours{list-style:none;margin:0;padding:0;max-width:420px}
+.hours li{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line)}
+.note{font-size:.85rem;color:var(--muted);margin-top:16px}
+footer{background:var(--ink);color:var(--bg);padding:28px 0;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) footer{background:#071512;color:#EAF0ED}}
+@media (prefers-reduced-motion:no-preference){.plate{animation:drop .7s ease-out both}@keyframes drop{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="plate">
+    <small>Taquaral · Campinas</small>
+    <h1>Esquina Boa</h1>
+    <div class="addr">R. Dona Maria Umbelina Couto, 533</div>
+  </div>
+  <p class="lead">Bar e restaurante no Taquaral. Chope gelado, comida de verdade e mesa para a turma toda.</p>
+  <div class="btns">
+    <a class="btn main" href="#reservar">Reservar mesa</a>
+    <a class="btn" href="https://maps.app.goo.gl/zejx9nkAwNCuopFK8">Como chegar</a>
+  </div>
+</div></header>
+
+<main>
+<section id="cardapio"><div class="wrap">
+  <h2>Cardápio</h2>
+  <p class="sub">Uma prévia de como o cardápio pode ficar online, com atualização simples.</p>
+  <div class="grid">
+    <div class="box"><h3>Petiscos</h3>
+      <div class="item"><div><b>Porção de calabresa acebolada</b><span>Serve 2 pessoas</span></div><div class="price">R$ 42</div></div>
+      <div class="item"><div><b>Batata frita com cheddar e bacon</b><span>Serve 2 pessoas</span></div><div class="price">R$ 38</div></div>
+      <div class="item"><div><b>Pastel de queijo (6 un.)</b></div><div class="price">R$ 30</div></div>
+    </div>
+    <div class="box"><h3>Pratos</h3>
+      <div class="item"><div><b>Parmegiana de frango</b><span>Arroz, fritas e salada</span></div><div class="price">R$ 54</div></div>
+      <div class="item"><div><b>Feijoada completa</b><span>Aos sábados</span></div><div class="price">R$ 58</div></div>
+      <div class="item"><div><b>Executivo do dia</b><span>De segunda a sexta</span></div><div class="price">R$ 36</div></div>
+    </div>
+    <div class="box"><h3>Bebidas</h3>
+      <div class="item"><div><b>Chope (300 ml)</b></div><div class="price">R$ 12</div></div>
+      <div class="item"><div><b>Caipirinha</b><span>Limão, morango ou maracujá</span></div><div class="price">R$ 22</div></div>
+      <div class="item"><div><b>Suco natural</b></div><div class="price">R$ 12</div></div>
+    </div>
+  </div>
+  <p class="note">Itens e preços de exemplo, só para a demonstração.</p>
+</div></section>
+
+<section id="horarios"><div class="wrap">
+  <h2>Horários</h2>
+  <p class="sub">Informe os horários reais e o site mostra se o bar está aberto agora.</p>
+  <ul class="hours">
+    <li><span>Segunda a sexta</span><b>11h30 às 23h</b></li>
+    <li><span>Sábado</span><b>11h30 à 0h</b></li>
+    <li><span>Domingo</span><b>11h30 às 18h</b></li>
+  </ul>
+  <p class="note">Horários de exemplo.</p>
+</div></section>
+
+<section id="reservar"><div class="wrap">
+  <h2>Reservar mesa</h2>
+  <p class="sub">O cliente toca no botão e já abre uma conversa no WhatsApp com a reserva preenchida.</p>
+  <div class="btns">
+    <a class="btn main" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20na%20Esquina%20Boa.">Reservar pelo WhatsApp</a>
+  </div>
+  <p class="note">Número de exemplo. Trocamos pelo número do restaurante.</p>
+</div></section>
+
+<section id="local"><div class="wrap">
+  <h2>Onde fica</h2>
+  <p class="sub">R. Dona Maria Umbelina Couto, 533 – Taquaral, Campinas – SP, 13076-011</p>
+  <a class="btn main" href="https://maps.app.goo.gl/zejx9nkAwNCuopFK8">Abrir no Google Maps</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>Esquina Boa Taquaral – Bar & Restaurante</span>
+  <span>Site de demonstração</span>
+</div></footer>
+</body>
+</html>
